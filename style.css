@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  /* box-sizing: border-box; */
+}
+body {
+  /* display: grid;
+  width: 100vw;
+  height: 100vh;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  grid-column-gap: 0px;
+  grid-row-gap: 0px; */
+  background: #333333;
+  margin: 0;
+}
+#title {
+  /* grid-area: 1 / 1 / 2 / 6; */
+  background-color: wheat;
+  /* text-align: center; */
+  height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footer {
+  /* grid-area: 5 / 1 / 6 / 6; */
+  background-color: wheat;
+  text-align: center;
+}
+#game-bord {
+  /* margin: 100px auto; */
+  /* width:max-content;
+    display:grid;
+    grid-template-columns: repeat(4,100px);
+    gap: 20px;
+    background-color: skyblue;
+    align-content: center; */
+    margin: 48px auto;
+  display: grid;
+  /* justify-content: center; */
+  width: max-content;
+  gap: 16px;
+
+  /* height: 100vh; */
+  grid-template-columns: repeat(4,100px);
+  /* grid-template-rows: repeat(5, 1fr); */
+  /* grid-column-gap: 0px; */
+  /* grid-row-gap: 0px; */
+  /* grid-template-rows: auto; */
+}
+.card {
+  /* border: 1px solid black;
+    display:grid; */
+  /* gap: 20px; */
+  height:100px ;
+  width: 60%;
+  /* height: 80%; */
+  background-color: white;
+  color: rgb(211, 208, 20);
+  border: 0.5px solid grey;
+  cursor: pointer;
+  background: #131010;
+  border-radius: 10px;
+  box-shadow: -5px -5px 5px 4px rgba(255, 253, 253, 0.4);
+}
